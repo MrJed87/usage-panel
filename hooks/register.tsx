@@ -22,7 +22,7 @@ const initial: UsageState = {
   compactions: 0,
   ttlMs: FIVE_MIN,
   isBandOn: true,
-  isAutoCompact: false,
+  isAutoCompact: true,
   leadMs: TWO_MIN,
   history: [],
 }
